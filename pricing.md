@@ -12,24 +12,17 @@ Prices vary depending on the size, shape and height of the cake required and the
 
 These can be made in a very wide range of flavours, shapes and sizes, to suit your brief.
 
--  **Bespoke designs** - From £100 for a 6” round, iced and decorated cake (*serves 12–24*).<br />
+-  **Bespoke designs** - From £110 for a 6” round, iced and decorated cake (*serves 12–24*).<br />
 <span class="small">*Figurines, or additional hand-made decorations may be charged extra, depending on your choice of design.*</span>
 
--  **Extra tall cakes** – From £130
+-  **Extra tall cakes** – From £140
 
--  **Tiered cakes** start from £140 for the smallest two tier options.<br /> 
+-  **Tiered cakes** start from £160 for the smallest two tier options.<br /> 
 <span class="small">*Prices for larger sizes on request.*</span> 
 
--  **Hand-carved illusion cakes** from £150 e.g. designer handbags, cameras, cars, musical instruments, animals.
+-  **Hand-carved illusion cakes** from £175 e.g. designer handbags, cameras, cars, musical instruments, animals.
 
--  **Hand-painted cakes** from £100 per tier.
-
-### Simple Cakes
-
--  **Fondant-iced cakes**
-Standard 3” height, fondant-iced sponge cakes, in vanilla or chocolate only, with ribbon and message only on a plain board. 
-From £55 for a 6” round cake (*serves 12–24*). 
-<span class="small">*Decorations, bespoke flavours, other shapes are charged extra.*</span>
+-  **Hand-painted cakes** from £110 per tier.
 
 ### Extras
 
@@ -44,10 +37,10 @@ From £55 for a 6” round cake (*serves 12–24*).
 
 **Minimum 12 of any one flavour, as I bake to order. Local collection.**
 
--  £30 for a box of 12 deep-filled cupcakes with buttercream swirl and sprinkles, in your choice of colour theme. 
--  £40 upwards for a box of 12 with bespoke fondant designs of your choice, or edible photo toppers
+-  £40 for a box of 12 deep-filled cupcakes with buttercream swirl and sprinkles, in your choice of colour theme. 
+-  £50 upwards for a box of 12 with bespoke fondant designs of your choice, or edible photo toppers
 
 ### Occasional Specials
  
--  Box of 6 cupcakes from £20. Handmade toppers or edible photos are charged extra. 
--  Treat boxes from £40. A mixed gift box of cupcakes, iced cookies, cakesicles, geodes, chocolates etc.
+-  Box of 6 cupcakes from £25. Handmade toppers or edible photos are charged extra. 
+-  Treat boxes from £50. A mixed gift box of cupcakes, iced cookies, cakesicles, geodes, chocolates etc.

@@ -28,7 +28,6 @@ For **BESPOKE cakes and cupcakes**, choose from the following options:<br />(Min
 -  **Orange Drizzle** – *with fresh orange buttercream and orange curd*
 -  **Banoffee** – *banana cake with banana split buttercream and caramel sauce* 
 -  **Coffee & Walnut** – *with coffee buttercream*
--  **Apple & Cinnamon Crumble** – *with apple & cinnamon buttercream, Bramley apple sauce, and shortbread crumble*
 -  **Spiced Carrot & Orange** – *optional dried fruits, with fresh orange buttercream and orange curd*
 -  **Carrot & Walnut** – *with crushed walnuts and vanilla buttercream*
 -  **Coconut & Lime** – *coconut sponge with key lime buttercream*
